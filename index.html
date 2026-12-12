@@ -141,5 +141,7 @@
       renderMarkdown(`# Markdown Viewer\n\nこのページは **埋め込み前提** の静的Markdownレンダラです。\n\n- iframe 埋め込み対応\n- postMessage で動的更新可能\n- サーバー処理不要\n\n\`\`\`js\niframe.contentWindow.postMessage('# Hello', '*');\n\`\`\``);
     }
   </script>
+  <footer id="hosting-attribution" style="display:none;text-align:center;padding:8px 12px;font-size:11px;color:#666;">このサイトは <a href="https://pages.github.com/" target="_blank" rel="noopener noreferrer">GitHub Pages</a> で公開しています。</footer>
+  <script>if (window.top === window.self) document.getElementById("hosting-attribution").style.display = "block";</script>
 </body>
 </html>
